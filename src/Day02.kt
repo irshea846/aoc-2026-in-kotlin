@@ -54,7 +54,7 @@ fun main() {
     val test_data = "roygbv"
 
 //    day02.part1(test_data, test_pattern_1).also(::println)
-    day02.part1(test_data, test_pattern_2).also(::println)
+//    day02.part1(test_data, test_pattern_2).also(::println)
 //    day02.part1(test_data, test_pattern_3).also(::println)
 //    day02.part1(test_data, test_pattern_4).also(::println)
 //    day02.parse()
