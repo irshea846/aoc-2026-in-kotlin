@@ -35,7 +35,7 @@ fun main() {
     // check(part1(listOf("test_input")) == 1)
 
     // Or read a large test input from the `src/Day01_test.txt` file:
-    // val testInput = readInput("Day01")
+     val testInput = readInput("Day01")
     check(day01.part1() == 165807936)
     check(day01.part2() == 302342992)
 
