@@ -4,7 +4,7 @@ class Day02 : Day<String, CharArray>(2, 2026) {
 
     val pattern = charArrayOf('r', 'o', 'b', 'b', 'v', 'b')
 
-    override fun parse() {
+    override fun parse(input: String?, extra: CharArray?): Any {
         TODO("Not yet implemented")
     }
 
@@ -38,7 +38,7 @@ class Day02 : Day<String, CharArray>(2, 2026) {
         return steps
     }
 
-    override fun part2(input: String?, pattern: CharArray?): Int {
+    override fun part2(input: String?, extra: CharArray?): Int {
         TODO("Not yet implemented")
     }
 }

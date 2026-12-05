@@ -3,7 +3,7 @@ import java.io.File
 class Day03 : Day<Array<CharArray>, Nothing>(3, 2022) {
 
 
-    override fun parse(): Any {
+    override fun parse(input: Array<CharArray>?, extra: Nothing?): Any {
         TODO("Not yet implemented")
     }
 
