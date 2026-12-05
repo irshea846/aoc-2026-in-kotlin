@@ -4,7 +4,7 @@ class Day01 : Day<Nothing, Nothing>(1, 2022) {
 
     val ids = File("src/input/Day01.txt").readLines().map { it.toInt() } //readInput("Day01")
     lateinit var sortedIds: List<Int>
-    override fun parse() {
+    override fun parse(input: Nothing?, extra: Nothing?) {
         sortedIds = ids.groupingBy { it }
             .eachCount()
             .entries

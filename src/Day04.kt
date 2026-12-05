@@ -1,5 +1,6 @@
 class Day04 : Day<List<String>?, Nothing?>(4, 2026) {
-    override fun parse(): Any {
+
+    override fun parse(input: List<String>?, extra: Nothing?): Any {
         TODO("Not yet implemented")
     }
 
